@@ -17,7 +17,7 @@ dependencies = [
     "slack-sdk==3.51.0",
     "starlette==1.10.0",
     "structlog==26.1.0",
-    "uvicorn==0.56.0",
+    "uvicorn==0.57.0",
 ]
 
 [project.scripts]
